@@ -105,3 +105,10 @@ struct proc {
   struct inode *cwd;           // Current directory
   char name[16];               // Process name (debugging)
 };
+
+struct proc_info {
+int pid; // process ID
+int ppid; // parent process ID
+int state; // current process state
+uint64 sz; // size of process memory (bytes)
+};

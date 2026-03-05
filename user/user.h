@@ -47,3 +47,11 @@ void printf(const char*, ...) __attribute__ ((format (printf, 1, 2)));
 // umalloc.c
 void* malloc(uint);
 void free(void*);
+
+struct proc_info {
+int pid; // process ID
+int ppid; // parent process ID
+int state; // current process state
+uint64 sz; // size of process memory (bytes)
+};
+int getprocinfo(struct proc_info *info);
